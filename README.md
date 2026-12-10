@@ -7,6 +7,7 @@ Profissional de TI em transição para **SOC N1 / Blue Team**. CyberArk PAM · R
 - [Wazuh SOC Lab](https://github.com/hgardel/wazuh-soc-lab): SSH e Windows, Sysmon, regra 60204, MITRE ATT&CK, PowerShell codificado (regra 92057) e CIS.
 - [CyberGuard](https://github.com/hgardel/cyberguard): analisador de logs em Python com pytest.
 - [vagas-bot](https://github.com/hgardel/vagas-bot): monitor de vagas de cybersecurity.
+- [Contribuição ao SigmaHQ](https://github.com/SigmaHQ/sigma/pull/6663): 3 pull requests em revisão (allowlists de campos para GitHub Audit, Bitbucket Audit e Okta)
 
 ## Certificados
 
@@ -21,7 +22,7 @@ Profissional de TI em transição para **SOC N1 / Blue Team**. CyberArk PAM · R
 ## Em andamento
 
 - TryHackMe: path SOC Level 1
-- CompTIA Security+ (SY0-701): preparação
+- CompTIA Security+: preparação
 - Wazuh SOC Lab: próxima fase com Microsoft Sentinel (planejada)
 
 ## Contato
