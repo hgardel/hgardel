@@ -24,7 +24,7 @@ Profissional de TI em transição para **SOC N1 / Blue Team**. CyberArk PAM · R
 - TryHackMe: path SOC Level 1
 - Casos de análise de phishing (planejado)
 - CompTIA Security+: preparação
-- Wazuh SOC Lab: próxima fase com Microsoft Sentinel (planejada)
+- Fase 3: regras customizadas no Wazuh (planejada)
 
 ## Contato
 
